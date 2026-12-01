@@ -1,8 +1,8 @@
 ï»¿# Seu prêÂ³prio Jarvis, sem escrever cêÂ³digo ê¢â¬â vêÂ­deo do ARCKHÉ
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -17,6 +17,6 @@ Feito com o [Explicavideos](https://linnoff88-dev.github.io/arckhe-/guia/) (perf
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
